@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author Angelica Alexandra Alvarado Pallaroso
+ * @author Britney Anahi Marin Marcia
  */
 public class ArregloMayorMenor {
 
